@@ -1,0 +1,202 @@
+[
+  {
+    "id": "START",
+    "type": "start",
+    "text": "Good evening. Let’s reflect on your day.",
+    "next": "Q1"
+  },
+
+  {
+    "id": "Q1",
+    "type": "question",
+    "text": "How would you describe your day?",
+    "options": ["Productive", "Mixed", "Frustrating", "Tough"],
+    "next_map": {
+      "Productive": "A1_HIGH",
+      "Mixed": "A1_HIGH",
+      "Frustrating": "A1_LOW",
+      "Tough": "A1_LOW"
+    }
+  },
+
+  {
+    "id": "A1_HIGH",
+    "type": "reflection",
+    "text": "You showed agency today — you acted despite challenges.",
+    "next": "A1_Q2"
+  },
+  {
+    "id": "A1_LOW",
+    "type": "reflection",
+    "text": "It seems today felt out of your control. Let’s explore that.",
+    "next": "A1_Q2"
+  },
+
+  {
+    "id": "A1_Q2",
+    "type": "question",
+    "text": "When something went wrong, what did you do?",
+    "options": [
+      "Tried a different approach",
+      "Asked for help",
+      "Blamed situation",
+      "Did nothing"
+    ],
+    "next_map": {
+      "Tried a different approach": "A1_HIGH_2",
+      "Asked for help": "A1_HIGH_2",
+      "Blamed situation": "A1_LOW_2",
+      "Did nothing": "A1_LOW_2"
+    }
+  },
+
+  {
+    "id": "A1_HIGH_2",
+    "type": "reflection",
+    "text": "You took responsibility — that’s powerful.",
+    "next": "A2_Q1"
+  },
+  {
+    "id": "A1_LOW_2",
+    "type": "reflection",
+    "text": "You felt stuck — but there’s always some choice.",
+    "next": "A2_Q1"
+  },
+
+  {
+    "id": "A2_Q1",
+    "type": "question",
+    "text": "Which best describes your actions today?",
+    "options": [
+      "Helped someone beyond my role",
+      "Did my work properly",
+      "Expected more recognition",
+      "Felt others didn’t do enough"
+    ],
+    "next_map": {
+      "Helped someone beyond my role": "A2_HIGH",
+      "Did my work properly": "A2_HIGH",
+      "Expected more recognition": "A2_LOW",
+      "Felt others didn’t do enough": "A2_LOW"
+    }
+  },
+
+  {
+    "id": "A2_HIGH",
+    "type": "reflection",
+    "text": "You contributed actively — that builds trust and growth.",
+    "next": "A2_Q2"
+  },
+  {
+    "id": "A2_LOW",
+    "type": "reflection",
+    "text": "You focused more on expectations than contribution today.",
+    "next": "A2_Q2"
+  },
+
+  {
+    "id": "A2_Q2",
+    "type": "question",
+    "text": "How did you respond to team challenges?",
+    "options": [
+      "Supported others",
+      "Focused on own work",
+      "Expected others to fix",
+      "Got frustrated"
+    ],
+    "next_map": {
+      "Supported others": "A2_HIGH_2",
+      "Focused on own work": "A2_HIGH_2",
+      "Expected others to fix": "A2_LOW_2",
+      "Got frustrated": "A2_LOW_2"
+    }
+  },
+
+  {
+    "id": "A2_HIGH_2",
+    "type": "reflection",
+    "text": "You leaned into contribution.",
+    "next": "A3_Q1"
+  },
+  {
+    "id": "A2_LOW_2",
+    "type": "reflection",
+    "text": "You leaned toward expectation today.",
+    "next": "A3_Q1"
+  },
+
+  {
+    "id": "A3_Q1",
+    "type": "question",
+    "text": "Who were you thinking about most today?",
+    "options": [
+      "Only myself",
+      "My tasks",
+      "My team",
+      "Customers/users"
+    ],
+    "next_map": {
+      "Only myself": "A3_LOW",
+      "My tasks": "A3_LOW",
+      "My team": "A3_HIGH",
+      "Customers/users": "A3_HIGH"
+    }
+  },
+
+  {
+    "id": "A3_HIGH",
+    "type": "reflection",
+    "text": "You looked beyond yourself — that’s meaningful work.",
+    "next": "A3_Q2"
+  },
+  {
+    "id": "A3_LOW",
+    "type": "reflection",
+    "text": "Your focus stayed narrow today — that’s okay, but expandable.",
+    "next": "A3_Q2"
+  },
+
+  {
+    "id": "A3_Q2",
+    "type": "question",
+    "text": "How far did your thinking extend today?",
+    "options": [
+      "Only myself",
+      "My work",
+      "Team impact",
+      "Company/users impact"
+    ],
+    "next_map": {
+      "Only myself": "A3_LOW_2",
+      "My work": "A3_LOW_2",
+      "Team impact": "A3_HIGH_2",
+      "Company/users impact": "A3_HIGH_2"
+    }
+  },
+
+  {
+    "id": "A3_HIGH_2",
+    "type": "reflection",
+    "text": "You expanded your perspective — that’s growth.",
+    "next": "SUMMARY"
+  },
+  {
+    "id": "A3_LOW_2",
+    "type": "reflection",
+    "text": "Your focus stayed close — but can expand.",
+    "next": "SUMMARY"
+  },
+
+  {
+    "id": "SUMMARY",
+    "type": "summary",
+    "text": "Today gave you insights about control, contribution, and perspective. Small shifts here can change everything.",
+    "next": "END"
+  },
+
+  {
+    "id": "END",
+    "type": "end",
+    "text": "See you tomorrow."
+  }
+]
